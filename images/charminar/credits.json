@@ -1,0 +1,38 @@
+[
+  {
+    "file": "src/js/images/charminar/1.jpg",
+    "title": "Char Minar 1",
+    "author": "Rangan Datta Wiki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Char_Minar_1.jpg",
+    "sourceLabel": "Wikimedia Commons"
+  },
+  {
+    "file": "src/js/images/charminar/2.jpg",
+    "title": "Charminar - Distant view of the main facade framed by bustling historic market streets",
+    "author": "iMahesh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charminar_-_Distant_view_of_the_main_facade_framed_by_bustling_historic_market_streets.jpg",
+    "sourceLabel": "Wikimedia Commons"
+  },
+  {
+    "file": "src/js/images/charminar/3.jpg",
+    "title": "A Rainy Morning, Charminar",
+    "author": "Kavurisgs",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Rainy_Morning,_Charminar.jpg",
+    "sourceLabel": "Wikimedia Commons"
+  },
+  {
+    "file": "src/js/images/charminar/4.jpg",
+    "title": "Charminar (22 May 2016)",
+    "author": "Sbb1413",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charminar_(22_May_2016).jpg",
+    "sourceLabel": "Wikimedia Commons"
+  }
+]
