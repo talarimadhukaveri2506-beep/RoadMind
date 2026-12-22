@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>RoamMind — Your AI crew for every journey</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+
+  <!-- Google Fonts: Poppins, Inter, Noto Sans Telugu -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/roami.css" />
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" defer></script>
+</head>
+<body>
+  <div id="app"></div>
+  <script>
+    if (window.location.protocol === 'file:') {
+      document.getElementById('app').innerHTML =
+        '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:Inter,system-ui,sans-serif;background:#0b1220;color:#e2e8f0;">' +
+        '<div style="max-width:520px;background:#111827;border:1px solid #334155;border-radius:16px;padding:28px;box-shadow:0 20px 45px rgba(0,0,0,0.4);">' +
+        '<h1 style="margin:0 0 10px;font-size:1.35rem;color:#fff;">RoamMind needs a local server</h1>' +
+        '<p style="margin:0 0 14px;line-height:1.6;color:#cbd5e1;">Browsers block JavaScript ES modules (<code>type="module"</code>) and <code>fetch()</code> when opening <code>index.html</code> directly via <code>file://</code>, which causes a blank white page.</p>' +
+        '<p style="margin:0 0 8px;font-size:0.9rem;color:#94a3b8;">Run this command in the <code>RoamMind</code> folder:</p>' +
+        '<pre style="margin:0 0 14px;padding:12px 14px;background:#020617;border-radius:8px;color:#5eead4;overflow-x:auto;font-size:0.9rem;">python -m http.server 8080</pre>' +
+        '<p style="margin:0;font-size:0.92rem;color:#cbd5e1;">Then open the local server URL shown in your terminal in your browser.</p>' +
+        '</div></div>';
+    }
+  </script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

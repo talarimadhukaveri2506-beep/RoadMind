@@ -1,0 +1,19 @@
+# Local config & secrets
+config.local.js
+.env
+.env.*
+*.env
+
+# Dependencies
+node_modules/
+
+# Vercel
+.vercel/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
