@@ -12,7 +12,7 @@ import { PLACES_DATA } from '../../data/placesData.js';
 import { DESTINATION_DETAILS } from '../../data/placeDetailsData.js';
 import { calculateTripBudget, getBudgetSavingTips } from '../agents/budgetAgent.js';
 import { t, getLang, formatINR, formatDate, pickLocalized } from '../i18n.js';
-import { isLLMConfigured, askLLM } from '../../src/services/llmService.js';
+import { isLLMConfigured, askLLM } from '../../services/llmService.js';
 import { fetchPlacePhotos, getCachedPlacePhotos } from './wikimediaService.js';
 
 // Offline seasonal / weather / food / packing knowledge keyed by destination ID
